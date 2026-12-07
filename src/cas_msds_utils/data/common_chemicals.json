@@ -1,0 +1,902 @@
+[
+  {
+    "rank": 1,
+    "cas": "64-17-5",
+    "name_cn": "乙醇（无水）",
+    "aliases_cn": "无水酒精",
+    "name_en": "alcohol anhydrous",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/alcohol-anhydrous-cas-64-17-5"
+  },
+  {
+    "rank": 2,
+    "cas": "67-56-1",
+    "name_cn": "甲醇",
+    "aliases_cn": "木醇 / 木精",
+    "name_en": "methanol",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/moh-cas-67-56-1"
+  },
+  {
+    "rank": 3,
+    "cas": "67-64-1",
+    "name_cn": "丙酮",
+    "aliases_cn": "二甲基酮",
+    "name_en": "acetone",
+    "family": "Ketones, Aldehydes & Esters (酮醛酯类)",
+    "url": "https://ghs-msds.cn/msds/aceton-cas-67-64-1"
+  },
+  {
+    "rank": 4,
+    "cas": "67-63-0",
+    "name_cn": "2-丙醇",
+    "aliases_cn": "异丙醇",
+    "name_en": "2-propanol",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/iris-cas-67-63-0"
+  },
+  {
+    "rank": 5,
+    "cas": "75-09-2",
+    "name_cn": "二氯甲烷",
+    "aliases_cn": "亚甲基氯 / 甲撑氯",
+    "name_en": "dichloromethane",
+    "family": "Halogenated Compounds (卤代烃与卤化物)",
+    "url": "https://ghs-msds.cn/msds/nevolin-cas-75-09-2"
+  },
+  {
+    "rank": 6,
+    "cas": "68-12-2",
+    "name_cn": "N,N-二甲基甲酰胺",
+    "aliases_cn": "甲酰二甲胺",
+    "name_en": "N,N-dimethylformamide",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/dmf-cas-68-12-2"
+  },
+  {
+    "rank": 7,
+    "cas": "108-88-3",
+    "name_cn": "甲苯",
+    "aliases_cn": "甲基苯 / 苯基甲烷",
+    "name_en": "toluene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/phme-cas-108-88-3"
+  },
+  {
+    "rank": 8,
+    "cas": "1330-20-7",
+    "name_cn": "二甲苯异构体混合物",
+    "aliases_cn": "",
+    "name_en": "xylene isomers mixture",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/xylene-isomers-mixture-cas-1330-20-7"
+  },
+  {
+    "rank": 9,
+    "cas": "141-78-6",
+    "name_cn": "乙酸乙酯",
+    "aliases_cn": "醋酸乙酯",
+    "name_en": "ethyl acetate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/etoac-cas-141-78-6"
+  },
+  {
+    "rank": 10,
+    "cas": "123-86-4",
+    "name_cn": "乙酸正丁酯",
+    "aliases_cn": "醋酸正丁酯",
+    "name_en": "n-butyl acetate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/acobu-cas-123-86-4"
+  },
+  {
+    "rank": 11,
+    "cas": "78-93-3",
+    "name_cn": "2-丁酮",
+    "aliases_cn": "丁酮 / 乙基甲基酮",
+    "name_en": "2-butanone",
+    "family": "Ketones, Aldehydes & Esters (酮醛酯类)",
+    "url": "https://ghs-msds.cn/msds/mek-cas-78-93-3"
+  },
+  {
+    "rank": 12,
+    "cas": "108-94-1",
+    "name_cn": "环己酮",
+    "aliases_cn": "",
+    "name_en": "cyclohexanone",
+    "family": "Ketones, Aldehydes & Esters (酮醛酯类)",
+    "url": "https://ghs-msds.cn/msds/cyh-cas-108-94-1"
+  },
+  {
+    "rank": 13,
+    "cas": "110-54-3",
+    "name_cn": "正己烷",
+    "aliases_cn": "己烷",
+    "name_en": "n-hexane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/hexh-cas-110-54-3"
+  },
+  {
+    "rank": 14,
+    "cas": "107-06-2",
+    "name_cn": "1,2-二氯乙烷",
+    "aliases_cn": "乙撑二氯 / 亚乙基二氯",
+    "name_en": "1,2-dichloroethane",
+    "family": "Halogenated Compounds (卤代烃与卤化物)",
+    "url": "https://ghs-msds.cn/msds/dce-cas-107-06-2"
+  },
+  {
+    "rank": 15,
+    "cas": "100-42-5",
+    "name_cn": "苯乙烯（稳定的）",
+    "aliases_cn": "乙烯苯",
+    "name_en": "styrene,stabilized",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/styrene-stabilized-cas-100-42-5"
+  },
+  {
+    "rank": 16,
+    "cas": "100-41-4",
+    "name_cn": "乙苯",
+    "aliases_cn": "乙基苯",
+    "name_en": "ethylbenzene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/pyj-cas-100-41-4"
+  },
+  {
+    "rank": 17,
+    "cas": "108-10-1",
+    "name_cn": "4-甲基-2-戊酮",
+    "aliases_cn": "甲基异丁基酮 / 异己酮",
+    "name_en": "4-methylpentan-2-one",
+    "family": "Ketones, Aldehydes & Esters (酮醛酯类)",
+    "url": "https://ghs-msds.cn/msds/mik-cas-108-10-1"
+  },
+  {
+    "rank": 18,
+    "cas": "1634-04-4",
+    "name_cn": "甲基叔丁基醚",
+    "aliases_cn": "2-甲氧基-2-甲基丙烷 / MTBE",
+    "name_en": "tert-butyl methyl ether",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/mtbe-cas-1634-04-4"
+  },
+  {
+    "rank": 19,
+    "cas": "109-99-9",
+    "name_cn": "四氢呋喃",
+    "aliases_cn": "氧杂环戊烷",
+    "name_en": "tetrahydrofuran",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/thf-cas-109-99-9"
+  },
+  {
+    "rank": 20,
+    "cas": "75-05-8",
+    "name_cn": "乙腈",
+    "aliases_cn": "甲基氰",
+    "name_en": "acetonitrile",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/ccn-cas-75-05-8"
+  },
+  {
+    "rank": 21,
+    "cas": "111-76-2",
+    "name_cn": "2-丁氧基乙醇",
+    "aliases_cn": "乙二醇丁醚 / 丁基溶纤剂",
+    "name_en": "2-butoxyethanol",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/bucs-cas-111-76-2"
+  },
+  {
+    "rank": 22,
+    "cas": "107-21-1",
+    "name_cn": "乙二醇",
+    "aliases_cn": "",
+    "name_en": "ethanediol",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/peg-cas-107-21-1"
+  },
+  {
+    "rank": 23,
+    "cas": "64-19-7",
+    "name_cn": "乙酸（含量>80%）",
+    "aliases_cn": "醋酸",
+    "name_en": "acetic acid (more than 80%)",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/acetic-acid-more-than-80-cas-64-19-7"
+  },
+  {
+    "rank": 24,
+    "cas": "64-18-6",
+    "name_cn": "甲酸",
+    "aliases_cn": "蚁酸",
+    "name_en": "methane acid",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/add-f-cas-64-18-6"
+  },
+  {
+    "rank": 25,
+    "cas": "79-09-4",
+    "name_cn": "丙酸",
+    "aliases_cn": "",
+    "name_en": "propionic acid",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/prozoin-cas-79-09-4"
+  },
+  {
+    "rank": 26,
+    "cas": "79-10-7",
+    "name_cn": "丙烯酸（稳定的）",
+    "aliases_cn": "",
+    "name_en": "acrylic acid,stabilized",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/acrylic-acid-stabilized-cas-79-10-7"
+  },
+  {
+    "rank": 27,
+    "cas": "108-31-6",
+    "name_cn": "马来酸酐",
+    "aliases_cn": "马来酐 / 失水苹果酸酐",
+    "name_en": "maleic anhydride",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/maleinanhydrid-cas-108-31-6"
+  },
+  {
+    "rank": 28,
+    "cas": "85-44-9",
+    "name_cn": "邻苯二甲酸酐（含马来酸酐大于0.05%）",
+    "aliases_cn": "苯酐 / 酞酐",
+    "name_en": "phthalic anhydride with more than 0.05% of maleic anhydride",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/phthalic-anhydride-with-more-than-0-05-of-maleic-anhydride-cas-85-44-9"
+  },
+  {
+    "rank": 29,
+    "cas": "108-95-2",
+    "name_cn": "苯酚",
+    "aliases_cn": "酚 / 石炭酸",
+    "name_en": "phenol",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/phenol-cas-108-95-2"
+  },
+  {
+    "rank": 30,
+    "cas": "50-00-0",
+    "name_cn": "甲醛溶液",
+    "aliases_cn": "福尔马林溶液",
+    "name_en": "formaldehyde solution",
+    "family": "Ketones, Aldehydes & Esters (酮醛酯类)",
+    "url": "https://ghs-msds.cn/msds/bfv-cas-50-00-0"
+  },
+  {
+    "rank": 31,
+    "cas": "75-07-0",
+    "name_cn": "乙醛",
+    "aliases_cn": "",
+    "name_en": "ethanal",
+    "family": "Ketones, Aldehydes & Esters (酮醛酯类)",
+    "url": "https://ghs-msds.cn/msds/mecho-cas-75-07-0"
+  },
+  {
+    "rank": 32,
+    "cas": "110-62-3",
+    "name_cn": "1-戊醛",
+    "aliases_cn": "正戊醛",
+    "name_en": "valeraldehyde",
+    "family": "Ketones, Aldehydes & Esters (酮醛酯类)",
+    "url": "https://ghs-msds.cn/msds/pno-cas-110-62-3"
+  },
+  {
+    "rank": 33,
+    "cas": "1310-73-2",
+    "name_cn": "氢氧化钠溶液（含量≥30%）",
+    "aliases_cn": "",
+    "name_en": "sodium hydroxide solution(not less than 30%)",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/sodium-hydroxide-solution-not-less-than-30-cas-1310-73-2"
+  },
+  {
+    "rank": 34,
+    "cas": "1310-58-3",
+    "name_cn": "氢氧化钾溶液（含量≥30%）",
+    "aliases_cn": "",
+    "name_en": "potassium hydroxide solution(not less than 30%)",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/potassium-hydroxide-solution-not-less-than-30-cas-1310-58-3"
+  },
+  {
+    "rank": 35,
+    "cas": "7647-01-0",
+    "name_cn": "盐酸",
+    "aliases_cn": "氢氯酸",
+    "name_en": "hydrochloric acid",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/hydrochloric-acid-cas-7647-01-0"
+  },
+  {
+    "rank": 36,
+    "cas": "7664-93-9",
+    "name_cn": "硫酸",
+    "aliases_cn": "",
+    "name_en": "sulphuric acid",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/bov-cas-7664-93-9"
+  },
+  {
+    "rank": 37,
+    "cas": "7697-37-2",
+    "name_cn": "硝酸",
+    "aliases_cn": "",
+    "name_en": "nitric acid",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/rfna-cas-7697-37-2"
+  },
+  {
+    "rank": 38,
+    "cas": "7664-38-2",
+    "name_cn": "正磷酸",
+    "aliases_cn": "磷酸",
+    "name_en": "phosphoric acid",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/sonac-cas-7664-38-2"
+  },
+  {
+    "rank": 39,
+    "cas": "7664-39-3",
+    "name_cn": "氢氟酸",
+    "aliases_cn": "氟化氢溶液",
+    "name_en": "hydrofluoric acid",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/hydrofluoric-acid-cas-7664-39-3"
+  },
+  {
+    "rank": 40,
+    "cas": "7722-84-1",
+    "name_cn": "过氧化氢溶液（含量≥60%）",
+    "aliases_cn": "",
+    "name_en": "hydrogen peroxide solution (more than 8%)",
+    "family": "Oxidizers & Peroxides (氧化剂与过氧化物)",
+    "url": "https://ghs-msds.cn/msds/peo-more-than-60-cas-7722-84-1"
+  },
+  {
+    "rank": 41,
+    "cas": "7681-52-9",
+    "name_cn": "次氯酸钠溶液（含有效氯>5%）",
+    "aliases_cn": "",
+    "name_en": "sodium hypochlorite solution, containing more than 5% available chlorine",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/sodium-hypochlorite-solution-containing-more-than-5-available-chlorine-cas-7681-52-9"
+  },
+  {
+    "rank": 42,
+    "cas": "7664-41-7",
+    "name_cn": "氨",
+    "aliases_cn": "液氨 / 氨气",
+    "name_en": "ammonia",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/azane-cas-7664-41-7"
+  },
+  {
+    "rank": 43,
+    "cas": "1336-21-6",
+    "name_cn": "氢氧化铵",
+    "aliases_cn": "",
+    "name_en": "ammonia ....%",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/aquammonia-cas-1336-21-6"
+  },
+  {
+    "rank": 44,
+    "cas": "7782-50-5",
+    "name_cn": "氯",
+    "aliases_cn": "液氯 / 氯气",
+    "name_en": "chlorine",
+    "family": "Halogenated Compounds (卤代烃与卤化物)",
+    "url": "https://ghs-msds.cn/msds/chlor-cas-7782-50-5"
+  },
+  {
+    "rank": 45,
+    "cas": "7704-34-9",
+    "name_cn": "硫磺",
+    "aliases_cn": "硫",
+    "name_en": "sulphur",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/motto-cas-7704-34-9"
+  },
+  {
+    "rank": 46,
+    "cas": "7727-37-9",
+    "name_cn": "氮（压缩的或液化的）",
+    "aliases_cn": "",
+    "name_en": "nitrogen,compressed or liquid",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/diazyne-cas-7727-37-9"
+  },
+  {
+    "rank": 47,
+    "cas": "124-38-9",
+    "name_cn": "二氧化碳（压缩的或液化的）",
+    "aliases_cn": "碳酸酐",
+    "name_en": "carbon dioxide,compressed or liquid",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/cardice-cas-124-38-9"
+  },
+  {
+    "rank": 48,
+    "cas": "74-82-8",
+    "name_cn": "甲烷",
+    "aliases_cn": "",
+    "name_en": "methane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/methane-cas-74-82-8"
+  },
+  {
+    "rank": 49,
+    "cas": "74-98-6",
+    "name_cn": "丙烷",
+    "aliases_cn": "",
+    "name_en": "propane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/propan-cas-74-98-6"
+  },
+  {
+    "rank": 50,
+    "cas": "106-97-8",
+    "name_cn": "正丁烷",
+    "aliases_cn": "丁烷",
+    "name_en": "butane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/butan-cas-106-97-8"
+  },
+  {
+    "rank": 51,
+    "cas": "68476-85-7",
+    "name_cn": "液化石油气",
+    "aliases_cn": "石油气（液化的）",
+    "name_en": "petroleum gases,liquefied",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/petroleum-gas-cas-68476-85-7"
+  },
+  {
+    "rank": 52,
+    "cas": "74-86-2",
+    "name_cn": "乙炔",
+    "aliases_cn": "电石气",
+    "name_en": "acetylene",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/ethin-cas-74-86-2"
+  },
+  {
+    "rank": 53,
+    "cas": "74-85-1",
+    "name_cn": "乙烯",
+    "aliases_cn": "",
+    "name_en": "ethylene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/elayl-cas-74-85-1"
+  },
+  {
+    "rank": 54,
+    "cas": "115-07-1",
+    "name_cn": "丙烯",
+    "aliases_cn": "",
+    "name_en": "propene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/propene-cas-115-07-1"
+  },
+  {
+    "rank": 55,
+    "cas": "75-21-8",
+    "name_cn": "环氧乙烷",
+    "aliases_cn": "氧化乙烯",
+    "name_en": "oxirane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/eto-cas-75-21-8"
+  },
+  {
+    "rank": 56,
+    "cas": "75-56-9",
+    "name_cn": "1,2-环氧丙烷",
+    "aliases_cn": "氧化丙烯 / 甲基环氧乙烷",
+    "name_en": "1,2-epoxypropane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/epihydrin-cas-75-56-9"
+  },
+  {
+    "rank": 57,
+    "cas": "106-89-8",
+    "name_cn": "1-氯-2,3-环氧丙烷",
+    "aliases_cn": "环氧氯丙烷 / 3-氯-1,2-环氧丙烷",
+    "name_en": "1-chloro-2,3-epoxypropane",
+    "family": "Halogenated Compounds (卤代烃与卤化物)",
+    "url": "https://ghs-msds.cn/msds/ech-cas-106-89-8"
+  },
+  {
+    "rank": 58,
+    "cas": "108-05-4",
+    "name_cn": "乙酸乙烯酯（稳定的）",
+    "aliases_cn": "乙烯基乙酸酯 / 醋酸乙烯酯",
+    "name_en": "vinyl acetate,stabilized",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/vinyl-acetate-stabilized-cas-108-05-4"
+  },
+  {
+    "rank": 59,
+    "cas": "80-62-6",
+    "name_cn": "甲基丙烯酸甲酯（稳定的）",
+    "aliases_cn": "牙托水 / 有机玻璃单体",
+    "name_en": "methyl methacrylate,stabilized",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/diakon-cas-80-62-6"
+  },
+  {
+    "rank": 60,
+    "cas": "96-33-3",
+    "name_cn": "丙烯酸甲酯（稳定的）",
+    "aliases_cn": "",
+    "name_en": "methyl acrylate,stabilized",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/methyl-acrylate-stabilized-cas-96-33-3"
+  },
+  {
+    "rank": 61,
+    "cas": "141-32-2",
+    "name_cn": "丙烯酸正丁酯（稳定的）",
+    "aliases_cn": "",
+    "name_en": "n-butyl acrylate,stabilized",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/n-butyl-acrylate-stabilized-cas-141-32-2"
+  },
+  {
+    "rank": 62,
+    "cas": "103-11-7",
+    "name_cn": "丙烯酸2-乙基己酯",
+    "aliases_cn": "",
+    "name_en": "2-ethylhexyl acrylate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/2-ethylhexyl-acrylate-cas-103-11-7"
+  },
+  {
+    "rank": 63,
+    "cas": "584-84-9",
+    "name_cn": "甲苯-2,4-二异氰酸酯",
+    "aliases_cn": "2,4-二异氰酸甲苯酯 / 2,4-TDI",
+    "name_en": "toluene-2,4-di-isocyanate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/tdi-cas-584-84-9"
+  },
+  {
+    "rank": 64,
+    "cas": "101-68-8",
+    "name_cn": "二苯基甲烷-4,4’-二异氰酸酯",
+    "aliases_cn": "亚甲基双(4,1-亚苯基)二异氰酸酯 / 4,4’-二异氰酸二苯甲烷",
+    "name_en": "diphenylmethane-4,4’-diisocyanate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/mdi-cas-101-68-8"
+  },
+  {
+    "rank": 65,
+    "cas": "822-06-0",
+    "name_cn": "六亚甲基二异氰酸酯",
+    "aliases_cn": "六甲撑二异氰酸酯 / 1,6-二异氰酸己烷",
+    "name_en": "hexamethylene-di-isocyanate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/hdi-cas-822-06-0"
+  },
+  {
+    "rank": 66,
+    "cas": "26447-40-5",
+    "name_cn": "二苯基甲烷二异氰酸酯",
+    "aliases_cn": "MDI",
+    "name_en": "methylenediphenyl diisocyanates",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/mdi-cas-26447-40-5"
+  },
+  {
+    "rank": 67,
+    "cas": "108-78-1",
+    "name_cn": "1,3,5-三嗪-2,4,6-三胺、三聚氰胺",
+    "aliases_cn": "蜜胺 / 氰 脲三酰胺",
+    "name_en": "1,3,5-Triazine-2,4,6-triamine, Cyanuramide",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/aero-cas-108-78-1"
+  },
+  {
+    "rank": 68,
+    "cas": "62-53-3",
+    "name_cn": "苯胺",
+    "aliases_cn": "氨基苯",
+    "name_en": "aniline",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/anl-cas-62-53-3"
+  },
+  {
+    "rank": 69,
+    "cas": "110-86-1",
+    "name_cn": "吡啶",
+    "aliases_cn": "氮杂苯",
+    "name_en": "pyridine",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/azine-cas-110-86-1"
+  },
+  {
+    "rank": 70,
+    "cas": "109-89-7",
+    "name_cn": "二乙胺",
+    "aliases_cn": "",
+    "name_en": "diethylamine",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/diethamine-cas-109-89-7"
+  },
+  {
+    "rank": 71,
+    "cas": "121-44-8",
+    "name_cn": "三乙胺",
+    "aliases_cn": "",
+    "name_en": "triethylamine",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/trietilamina-cas-121-44-8"
+  },
+  {
+    "rank": 72,
+    "cas": "141-43-5",
+    "name_cn": "2-氨基乙醇",
+    "aliases_cn": "乙醇胺 / 2-羟基乙胺",
+    "name_en": "2-aminoethanol",
+    "family": "Bases & Amines (碱类与胺类)",
+    "url": "https://ghs-msds.cn/msds/olamine-cas-141-43-5"
+  },
+  {
+    "rank": 73,
+    "cas": "7758-98-7",
+    "name_cn": "硫酸铜",
+    "aliases_cn": "",
+    "name_en": "copper sulphate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/delcup-cas-7758-98-7"
+  },
+  {
+    "rank": 74,
+    "cas": "7720-78-7",
+    "name_cn": "七水合硫酸亚铁",
+    "aliases_cn": "",
+    "name_en": "iron (II) sulfate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/kesuka-cas-7720-78-7"
+  },
+  {
+    "rank": 75,
+    "cas": "7705-08-0",
+    "name_cn": "三氯化铁",
+    "aliases_cn": "氯化铁",
+    "name_en": "ferric chloride",
+    "family": "Halogenated Compounds (卤代烃与卤化物)",
+    "url": "https://ghs-msds.cn/msds/ferric-chloride-cas-7705-08-0"
+  },
+  {
+    "rank": 76,
+    "cas": "10043-01-3",
+    "name_cn": "硫酸铝、硫酸铝(3:2)",
+    "aliases_cn": "",
+    "name_en": "Aluminium sulfate, Sulfuric acid, aluminum salt (3:2)",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/fertosan-cas-10043-01-3"
+  },
+  {
+    "rank": 77,
+    "cas": "7446-70-0",
+    "name_cn": "三氯化铝（无水）",
+    "aliases_cn": "氯化铝",
+    "name_en": "aluminium chloride,anhydrous",
+    "family": "Halogenated Compounds (卤代烃与卤化物)",
+    "url": "https://ghs-msds.cn/msds/aarica-cas-7446-70-0"
+  },
+  {
+    "rank": 78,
+    "cas": "7646-85-7",
+    "name_cn": "氯化锌",
+    "aliases_cn": "",
+    "name_en": "zinc chloride",
+    "family": "Halogenated Compounds (卤代烃与卤化物)",
+    "url": "https://ghs-msds.cn/msds/zinc-chloride-cas-7646-85-7"
+  },
+  {
+    "rank": 79,
+    "cas": "7778-50-9",
+    "name_cn": "重铬酸钾",
+    "aliases_cn": "红矾钾",
+    "name_en": "potassium dichromate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/iopezite-cas-7778-50-9"
+  },
+  {
+    "rank": 80,
+    "cas": "7757-79-1",
+    "name_cn": "硝酸钾",
+    "aliases_cn": "",
+    "name_en": "potassium nitrate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/nitre-cas-7757-79-1"
+  },
+  {
+    "rank": 81,
+    "cas": "3811-04-9",
+    "name_cn": "氯酸钾",
+    "aliases_cn": "",
+    "name_en": "potassium chlorate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/potassium-chlorate-cas-3811-04-9"
+  },
+  {
+    "rank": 82,
+    "cas": "7631-99-4",
+    "name_cn": "硝酸钠",
+    "aliases_cn": "",
+    "name_en": "sodium nitrate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/nitratine-cas-7631-99-4"
+  },
+  {
+    "rank": 83,
+    "cas": "497-19-8",
+    "name_cn": "碳酸钠",
+    "aliases_cn": "",
+    "name_en": "sodium carbonate",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/na-x-cas-497-19-8"
+  },
+  {
+    "rank": 84,
+    "cas": "1314-13-2",
+    "name_cn": "氧化锌",
+    "aliases_cn": "",
+    "name_en": "zinc oxide",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/zinc-oxide-cas-1314-13-2"
+  },
+  {
+    "rank": 85,
+    "cas": "79-21-0",
+    "name_cn": "过乙酸（含量≤16%,含水≥39%,含乙酸≥15%,含过氧化氢≤24%,含有稳定剂）",
+    "aliases_cn": "过醋酸 / 过氧乙酸",
+    "name_en": "peracetic acid (not more than 16%, and water not less than 39%, and acetic acid not less than 15%, and hydrogen peroxid not more than 24%, with stabilizer)",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/peracetic-acid-16pct-stabilized-cas-79-21-0"
+  },
+  {
+    "rank": 86,
+    "cas": "108-24-7",
+    "name_cn": "乙酸酐",
+    "aliases_cn": "醋酸酐",
+    "name_en": "acetyl oxide",
+    "family": "Acids & Anhydrides (酸类与酸酐)",
+    "url": "https://ghs-msds.cn/msds/acoac-cas-108-24-7"
+  },
+  {
+    "rank": 87,
+    "cas": "115-10-6",
+    "name_cn": "二甲醚",
+    "aliases_cn": "甲醚",
+    "name_en": "dimethyl ether",
+    "family": "Alcohols, Phenols & Ethers (醇酚醚类)",
+    "url": "https://ghs-msds.cn/msds/dymel-cas-115-10-6"
+  },
+  {
+    "rank": 88,
+    "cas": "110-71-4",
+    "name_cn": "1,2-二甲氧基乙烷",
+    "aliases_cn": "二甲基溶纤剂 / 乙二醇二甲醚",
+    "name_en": "1,2-dimethoxyethane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/gdme-cas-110-71-4"
+  },
+  {
+    "rank": 89,
+    "cas": "8002-05-9",
+    "name_cn": "石油原油",
+    "aliases_cn": "原油",
+    "name_en": "petroleum",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/petroleum-cas-8002-05-9"
+  },
+  {
+    "rank": 90,
+    "cas": "8052-41-3",
+    "name_cn": "干洗溶剂",
+    "aliases_cn": "",
+    "name_en": "Stoddard solvent",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/stoddard-solvent-cas-8052-41-3"
+  },
+  {
+    "rank": 91,
+    "cas": "64742-47-8",
+    "name_cn": "石油加氢轻馏分",
+    "aliases_cn": "",
+    "name_en": "combination of hydrocarbons obtained by treating a petroleum fraction with hydrogen in the presence of a catalyst. It consists of hydrocarbons having carbon numbers predominantly in the range of C9 through C16 and boiling in the range of approximately 15",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/hydrotreated-light-petroleum-distillates-cas-64742-47-8"
+  },
+  {
+    "rank": 92,
+    "cas": "64742-95-6",
+    "name_cn": "C9-10芳香烃类",
+    "aliases_cn": "",
+    "name_en": "Solvent naphtha (petroleum), light arom.",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/solvent-naphtha-petroleum-light-arom-cas-64742-95-6"
+  },
+  {
+    "rank": 93,
+    "cas": "64742-48-9",
+    "name_cn": "石油精",
+    "aliases_cn": "",
+    "name_en": "Naphtha (petroleum), hydrotreated heavy",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/naphtha-petroleum-hydrotreated-heavy-cas-64742-48-9"
+  },
+  {
+    "rank": 94,
+    "cas": "8006-64-2",
+    "name_cn": "松节油",
+    "aliases_cn": "",
+    "name_en": "turpentine,oil",
+    "family": "Industrial & Specialty Chemicals (工业与精细化学品)",
+    "url": "https://ghs-msds.cn/msds/turpentine-oil-cas-8006-64-2"
+  },
+  {
+    "rank": 95,
+    "cas": "98-82-8",
+    "name_cn": "异丙基苯",
+    "aliases_cn": "枯烯 / 异丙苯",
+    "name_en": "isopropylbenzene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/cumol-cas-98-82-8"
+  },
+  {
+    "rank": 96,
+    "cas": "95-63-6",
+    "name_cn": "1,2,4-三甲基苯",
+    "aliases_cn": "假枯烯",
+    "name_en": "1,2,4-trimethylbenzene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/xbz-cas-95-63-6"
+  },
+  {
+    "rank": 97,
+    "cas": "108-67-8",
+    "name_cn": "1,3,5-三甲基苯",
+    "aliases_cn": "均三甲苯",
+    "name_en": "1,3,5-trimethylbenzene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/fleet-x-cas-108-67-8"
+  },
+  {
+    "rank": 98,
+    "cas": "71-43-2",
+    "name_cn": "苯",
+    "aliases_cn": "纯苯",
+    "name_en": "benzene",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/bnz-cas-71-43-2"
+  },
+  {
+    "rank": 99,
+    "cas": "110-82-7",
+    "name_cn": "环己烷",
+    "aliases_cn": "六氢化苯",
+    "name_en": "cyclohexane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/cyclohexan-cas-110-82-7"
+  },
+  {
+    "rank": 100,
+    "cas": "142-82-5",
+    "name_cn": "正庚烷",
+    "aliases_cn": "庚烷",
+    "name_en": "n-heptane",
+    "family": "Hydrocarbons & Aromatics (烃类与芳烃)",
+    "url": "https://ghs-msds.cn/msds/heptan-cas-142-82-5"
+  }
+]

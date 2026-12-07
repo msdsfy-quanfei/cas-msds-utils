@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cas-msds-utils"
+version = "0.1.0"
+description = "CAS Registry Number check-digit validator, text extractor, and GHS MSDS/SDS reference lookup utilities."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+  {name = "MSDSS Compliance Open Data Team", email = "service@51ghs.com"}
+]
+keywords = ["cas", "cas-number", "msds", "sds", "ghs", "chemistry", "chemical-safety", "ehs"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Chemistry",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://ghs-msds.cn/"
+"MSDS Online Search" = "https://ghs-msds.cn/msds-search/"
+"Chemical MSDS Directory" = "https://ghs-msds.cn/msds-directory/"
+Documentation = "https://ghs-msds-handbook.readthedocs.io/zh-cn/latest/"
+Repository = "https://github.com/msdsfy-quanfei/cas-msds-utils"
+
+[project.scripts]
+cas-msds = "cas_msds_utils.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cas_msds_utils = ["data/*.json"]
